@@ -1,0 +1,25 @@
+[Bb]in/
+[Oo]bj/
+*.json.log
+*.pyc
+.vs/
+.SUO
+*.user
+*.userosscache
+*.sln.docstates
+PublishProfiles/
+Generated Files/
+AppPackages/
+BundleArtifacts/
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+EchoSphere.Services.Media/AssetStore/Avatars/*.png
+EchoSphere.Services.Media/AssetStore/AudioCache/*.wav
+EchoSphere.Services.Media/AssetStore/VideoCache/*.mp4
+EchoSphere.Services.Media/AssetStore/GeneratedDocs/*.xlsx
+EchoSphere.Services.Media/AssetStore/GeneratedDocs/*.pdf
+!EchoSphere.Services.Media/AssetStore/**/.gitkeep

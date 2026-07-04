@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EchoSphere.Client.Desktop/EchoSphere.Client.Desktop.csproj" />
+  <Project Path="EchoSphere.Core.Orchestration/EchoSphere.Core.Orchestration.csproj" />
+  <Project Path="EchoSphere.Infrastructure.Data/EchoSphere.Infrastructure.Data.csproj" />
+</Solution>
